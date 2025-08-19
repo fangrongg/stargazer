@@ -1,0 +1,32 @@
+{
+  "name": "stargazer",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@remotion/bundler": "4.0.339",
+    "@remotion/cli": "4.0.339",
+    "@remotion/renderer": "4.0.339",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.339",
+    "zod": "3.22.3",
+    "@remotion/tailwind-v4": "4.0.339",
+    "tailwindcss": "4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.339",
+    "@types/react": "19.0.0",
+    "eslint": "9.19.0",
+    "prettier": "3.6.0",
+    "typescript": "5.8.2"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}
