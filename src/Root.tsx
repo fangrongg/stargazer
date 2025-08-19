@@ -41,10 +41,10 @@ export const RemotionRoot = () => {
       schema={mainSchema}
       calculateMetadata={calculateMetadata}
       defaultProps={{
-        repoOrg: "code-hike",
-        repoName: "codehike",
-        starCount: 100,
-        duration: 15,
+        repoOrg: "Qihoo360",
+        repoName: "360-LLaMA-Factory",
+        starCount: 547,
+        duration: 30,
         stargazers: null,
       }}
     />

@@ -2,8 +2,8 @@ import { Img, useVideoConfig } from "remotion";
 import { Stargazer } from "./cache";
 import { RepoHeader } from "./repo-header";
 
-const W = 1280 / 2.5;
-const H = 720 / 2.5;
+const W = 1280 / 1.8;
+const H = 720 / 1.8;
 
 export function Content({
   stargazers,
@@ -16,8 +16,10 @@ export function Content({
   readonly repoName: string;
   readonly progress: number;
 }) {
-  const gap = 102;
-  const startY = 76 - gap;
+
+
+  const gap = 100;
+  const startY = 100 - gap;
   const dy = progress * gap;
   const { width } = useVideoConfig();
 
@@ -25,7 +27,7 @@ export function Content({
     <div
       style={{
         flex: 1,
-        backgroundColor: "#f6f8fa",
+        backgroundColor: "#0d1117",
         position: "relative",
         maxWidth: W,
         maxHeight: H,
@@ -104,8 +106,8 @@ function StarBox({
       }}
     >
       <Img
-        width="64"
-        height="64"
+        width="60"
+        height="60"
         src={avatarUrl}
         style={{ borderRadius: "50%" }}
       />
